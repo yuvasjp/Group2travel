@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore The World - Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f8fb;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #003b5c;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #ffcc70;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ffcc70;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 450px;
+            background:
+            linear-gradient(rgba(0,0,0,0.4),
+            rgba(0,0,0,0.4)),
+            url("https://images.unsplash.com/photo-1501785888041-af3ef285b470")
+            center/cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #ff9800;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #e68900;
+        }
+
+        /* Destinations */
+        .destinations {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .destinations h2 {
+            font-size: 32px;
+            color: #003b5c;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns:
+            repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #003b5c;
+            margin: 15px;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* About Section */
+        .about {
+            background: #dceef5;
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #003b5c;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.7;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* Footer */
+        footer {
+            background: #003b5c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>TravelWorld</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Explore The World</h1>
+            <p>Discover beautiful places and create unforgettable memories.</p>
+            <a href="#destinations" class="btn">
+                Explore Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Destination Section -->
+    <section class="destinations" id="destinations">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                     alt="Beautiful mountains">
+                <h3>Switzerland</h3>
+                <p>Experience beautiful mountains, peaceful lakes and amazing scenery.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Beautiful beach">
+                <h3>Maldives</h3>
+                <p>Enjoy crystal-clear water, sunny beaches and relaxing holidays.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+                     alt="Italian coastal village">
+                <h3>Italy</h3>
+                <p>Explore historic cities, beautiful architecture and delicious food.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26"
+                     alt="Tokyo city">
+                <h3>Japan</h3>
+                <p>Discover modern cities, ancient temples and Japanese culture.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About TravelWorld</h2>
+        <p>
+            TravelWorld helps you discover amazing destinations
+            around the world. We believe travelling creates
+            unforgettable memories and gives you the opportunity
+            to explore new cultures, people and places.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact: travelworld@example.com</p>
+        <p>© 2026 TravelWorld. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
