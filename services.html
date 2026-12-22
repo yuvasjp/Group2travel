@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore World | Our Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #222;
+}
+
+/* Navigation */
+header {
+    background: #fff;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #009688;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #009688;
+}
+
+/* Hero Section */
+.hero {
+    height: 420px;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600')
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #009688;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #00796b;
+}
+
+/* Section */
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.section .subtitle {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+/* Services */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ddd;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    margin: 20px 0 10px;
+    color: #009688;
+}
+
+.service-card p {
+    color: #666;
+    padding: 0 20px 25px;
+    line-height: 1.6;
+}
+
+/* Why Choose Us */
+.why {
+    background: #e0f2f1;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+}
+
+.feature span {
+    font-size: 35px;
+}
+
+.feature h3 {
+    margin: 15px 0;
+    color: #009688;
+}
+
+/* Contact */
+.contact {
+    background: #fff;
+}
+
+.contact p {
+    margin: 15px 0 25px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background: #172b2a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .services,
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">ExploreWorld</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h1>Discover Your Next Adventure</h1>
+    <p>Explore beautiful destinations and create unforgettable memories.</p>
+    <a href="#services" class="btn">Explore Services</a>
+</section>
+
+<!-- Services -->
+<section class="section" id="services">
+
+    <h2>Our Travel Services</h2>
+    <p class="subtitle">
+        We provide everything you need for a perfect holiday.
+    </p>
+
+    <div class="services">
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700" alt="Travel planning">
+            <h3>Tour Packages</h3>
+            <p>Explore exciting domestic and international tour packages at affordable prices.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=700" alt="Flight booking">
+            <h3>Flight Booking</h3>
+            <p>Book your flight tickets easily and enjoy a comfortable travel experience.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700" alt="Hotel">
+            <h3>Hotel Reservation</h3>
+            <p>Find comfortable hotels and luxury resorts for a relaxing stay.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=700" alt="Transport">
+            <h3>Car Rentals</h3>
+            <p>Travel freely with our reliable car rental and transportation services.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=700" alt="Adventure">
+            <h3>Adventure Tourism</h3>
+            <p>Enjoy trekking, camping, sightseeing and exciting outdoor activities.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700" alt="Travel support">
+            <h3>Travel Assistance</h3>
+            <p>Get friendly customer support and travel guidance throughout your journey.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section why" id="why">
+
+    <h2>Why Choose ExploreWorld?</h2>
+    <p class="subtitle">Making every journey special and memorable.</p>
+
+    <div class="features">
+
+        <div class="feature">
+            <span>💰</span>
+            <h3>Affordable Prices</h3>
+            <p>Best travel deals within your budget.</p>
+        </div>
+
+        <div class="feature">
+            <span>🌍</span>
+            <h3>Best Destinations</h3>
+            <p>Discover amazing places around the world.</p>
+        </div>
+
+        <div class="feature">
+            <span>🛡️</span>
+            <h3>Safe Travel</h3>
+            <p>Enjoy a comfortable and reliable journey.</p>
+        </div>
+
+        <div class="feature">
+            <span>🎧</span>
+            <h3>24/7 Support</h3>
+            <p>We are always ready to help you.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="section contact" id="contact">
+
+    <h2>Plan Your Dream Vacation</h2>
+
+    <p>
+        Ready to explore the world? Contact us today
+        and let us plan your perfect holiday.
+    </p>
+
+    <a href="mailto:info@exploreworld.com" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 ExploreWorld Tourism. All Rights Reserved.</p>
+    <p>Explore More | Travel More | Live More</p>
+</footer>
+
+</body>
+</html>
